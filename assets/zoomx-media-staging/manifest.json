@@ -1,0 +1,86 @@
+[
+  {
+    "path": "assets/gallery/december-2026/on-location-filming.jpg",
+    "bytes": 487694,
+    "sha256": "6793d3087f74a07346c525fd378d96e66b505815c1647533d4e5d74547e0e574",
+    "parts": null
+  },
+  {
+    "path": "assets/gallery/december-2026/camera-operator-portrait.png",
+    "bytes": 5842214,
+    "sha256": "cc9d96cb1e270853e51ed7ff482451e2e95c73503e095c540f9842b8a18ba84d",
+    "parts": "01"
+  },
+  {
+    "path": "assets/gallery/december-2026/formal-portrait.png",
+    "bytes": 4731948,
+    "sha256": "5bae94f65845e2aaead0a06d5241ea4a6aaf2a6214fe193edd95a8a5688d3c80",
+    "parts": "02"
+  },
+  {
+    "path": "assets/gallery/december-2026/wedding-portrait.png",
+    "bytes": 3743887,
+    "sha256": "fbeb674144a680fc662475afd3c401d7403cb70803e2b5184a3125e192de7239",
+    "parts": "03"
+  },
+  {
+    "path": "assets/gallery/december-2026/wedding-couple.png",
+    "bytes": 3472166,
+    "sha256": "d665a7ca1fabd583c601b140d6d22d1aa1eb39eda55a1037b561be68604a03cf",
+    "parts": "04"
+  },
+  {
+    "path": "assets/gallery/december-2026/live-event-stage.jpg",
+    "bytes": 455416,
+    "sha256": "12f236cac4664d29c58dd34c415f5f11ab0ecd2d7efcdf065fd1250c006c2c37",
+    "parts": null
+  },
+  {
+    "path": "assets/gallery/december-2026/live-event-audience.jpg",
+    "bytes": 268473,
+    "sha256": "6886f578341f6b7c61a134aa4f96a3f78784f79b43bd8c19e5b2bdae04f251bc",
+    "parts": null
+  },
+  {
+    "path": "assets/gallery/december-2026/event-guest-portrait.jpg",
+    "bytes": 651579,
+    "sha256": "7ceb9831f25e2cb26529c9f8345a435151b5401728b92f2a5a3c973dc1f21d76",
+    "parts": null
+  },
+  {
+    "path": "assets/gallery/december-2026/event-artist-portrait.jpg",
+    "bytes": 465234,
+    "sha256": "fe75e0eee384c801fb88b81cccc8a300677e08de16966eff5718396b69160155",
+    "parts": null
+  },
+  {
+    "path": "assets/gallery/december-2026/event-fashion-portrait.jpg",
+    "bytes": 765146,
+    "sha256": "b633a13b232efd5da7945fa09bf2bc9e262a8927c7a555cfa43686aeef4e47bc",
+    "parts": null
+  },
+  {
+    "path": "assets/video-portfolio/angelica-before-after-web.mp4",
+    "bytes": 6731089,
+    "sha256": "39845bd4f5d03349a0206dd7e7f95171d9d1a83c304298384b329eb177566536",
+    "parts": "10"
+  },
+  {
+    "path": "assets/video-portfolio/angelica-before-after-poster.webp",
+    "bytes": 27870,
+    "sha256": "78d92e904711e0386a2e6672f2eb3d5c371426fe7b7856195a3612686d2113d4",
+    "parts": null
+  },
+  {
+    "path": "assets/video-portfolio/btrop-culinary-production.mp4",
+    "bytes": 9939345,
+    "sha256": "252675d0d300a857eb89a666a5cf54867f8fac861e0024b96d993e0bacb5318b",
+    "parts": "12"
+  },
+  {
+    "path": "assets/video-portfolio/btrop-culinary-production-poster.webp",
+    "bytes": 16078,
+    "sha256": "675dc88c05945ce0cec81b7728643bd715515ead8ed56c9f1cb405c8198ed666",
+    "parts": null
+  }
+]
